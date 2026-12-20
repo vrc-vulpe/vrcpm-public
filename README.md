@@ -4,3 +4,15 @@ VRChat Profile Manager for lauching multiple instances in VRC while keeping in-g
 Profiles are stored in `%LOCALAPPDATA%\VRChatProfileManager\profiles.json`.
 
 CURRENT BUILD : `0.1.0 beta`
+
+## Instructions - French only
+-  **Lancez `VRChatProfileManager.exe` en tant qu'admnistrateur.**
+- Lancez **steam** si il n'est pas déjà lancé.
+- Selectionnez `launch.exe` **dans le dossier d'installation de VRChat** en cliquant sur le bouton correspondant.
+- Ajoutez des profils que vous souhaitez utiliser pour vos instances. **Pour que les paramètres en jeu soient conservés pour chaque profils, créez un profil windows pour chacun d'entre eux via le bouton correspondant**. Vous pourrez modifier ou supprimer vos profils une fois créés.
+- **Cochez les profils que vous souhaitez lancer** et cliquez sur le bouton "**Lancer les profils**"
+
+> **Si vous utilisiez *VRC Quick Launcher*** 
+> (disponible dans *Tools* de *VRChat Creator Companion*)
+> Il peut y avoir des conflits de profils, si c'est le cas, pensez à les supprimer.
+
