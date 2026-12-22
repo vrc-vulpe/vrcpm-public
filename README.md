@@ -14,6 +14,8 @@ CURRENT BUILD : `0.2.0 beta`
 - Ajoutez des profils que vous souhaitez utiliser pour vos instances. **Pour que les paramètres en jeu soient conservés pour chaque profils, veuillez laisser coché l'isolation des paramètres**. Vous pourrez modifier ou supprimer vos profils une fois créés.
 - **Cochez les profils que vous souhaitez lancer** et cliquez sur le bouton "**Lancer les profils**"
 
+<img width="1879" height="879" alt="vrcpmgh" src="https://github.com/user-attachments/assets/2b96f62d-5cce-4c0d-9cb5-a52919915bb7" />
+
 > **Si vous utilisiez *VRC Quick Launcher*** 
 > (disponible dans *Tools* de *VRChat Creator Companion*)
 > Il peut y avoir des conflits de profils, si c'est le cas, pensez à les supprimer.
