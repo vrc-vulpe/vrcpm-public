@@ -1,17 +1,17 @@
 # Vulpé's VRChat Profile Manager - VRCPM
 VRChat Profile Manager for lauching multiple instances in VRC while keeping in-game settings for each profile. 
 
-[DOWNLOAD](https://github.com/vrc-vulpe/vrcpm-public/releases/download/Beta/VRCPM_0.1.0_beta.zip)
+[DOWNLOAD](https://github.com/vrc-vulpe/vrcpm-public/releases/download/0.2.0-beta/VRCPM_0.2.0-beta.zip)
 
 Profiles are stored in `%LOCALAPPDATA%\VRChatProfileManager\profiles.json`.
 
-CURRENT BUILD : `0.1.0 beta`
+CURRENT BUILD : `0.2.0 beta`
 
 ## Instructions - French only
 -  **Lancez `VRChatProfileManager.exe` en tant qu'admnistrateur.**
 - Lancez **steam** si il n'est pas déjà lancé.
 - Selectionnez `launch.exe` **dans le dossier d'installation de VRChat** en cliquant sur le bouton correspondant.
-- Ajoutez des profils que vous souhaitez utiliser pour vos instances. **Pour que les paramètres en jeu soient conservés pour chaque profils, créez un profil windows pour chacun d'entre eux via le bouton correspondant**. Vous pourrez modifier ou supprimer vos profils une fois créés.
+- Ajoutez des profils que vous souhaitez utiliser pour vos instances. **Pour que les paramètres en jeu soient conservés pour chaque profils, veuillez laisser coché l'isolation des paramètres**. Vous pourrez modifier ou supprimer vos profils une fois créés.
 - **Cochez les profils que vous souhaitez lancer** et cliquez sur le bouton "**Lancer les profils**"
 
 > **Si vous utilisiez *VRC Quick Launcher*** 
