@@ -1,5 +1,5 @@
 # Vulpé's VRChat Profile Manager - VRCPM
-VRChat Profile Manager for lauching multiple instances of VRC while keeping in-game settings for each profile. 
+VRChat Profile Manager for launching multiple instances of VRC while keeping in-game settings for each profile. 
 
 [DOWNLOAD](https://github.com/vrc-vulpe/vrcpm-public/releases/download/0.2.0-beta/VRCPM_0.2.0-beta.zip)
 
