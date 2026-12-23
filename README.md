@@ -1,11 +1,11 @@
 # Vulpé's VRChat Profile Manager - VRCPM
 VRChat Profile Manager for launching multiple instances of VRC while keeping in-game settings for each profile. 
 
-[DOWNLOAD](https://github.com/vrc-vulpe/vrcpm-public/releases/download/0.2.0-beta/VRCPM_0.2.0-beta.zip)
+[DOWNLOAD](https://github.com/vrc-vulpe/vrcpm-public/releases/download/0.2.1-beta/VRCPM_0.2.1-beta.zip)
 
 Profiles are stored in `%LOCALAPPDATA%\VRChatProfileManager\profiles.json`.
 
-CURRENT BUILD : `0.2.0 beta`
+CURRENT BUILD : `0.2.1 beta`
 
 ## Instructions - French only
 -  **Lancez `VRChatProfileManager.exe` en tant qu'admnistrateur.**
