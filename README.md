@@ -2,9 +2,9 @@
 
 **VRCPM** is a Windows desktop utility for managing and launching multiple VRChat launch profiles from one place. It starts VRChat's `launch.exe` directly in desktop mode, tracks each profile's instance number, and can optionally use separate local Windows accounts called "Isolation Profiles" to keep in-game settings apart and saved for later use.
 
-[DOWNLOAD](https://github.com/vrc-vulpe/vrcpm-public/releases/download/0.3.0-beta/VRCPM_0.3.0-beta.zip)
+[DOWNLOAD](https://github.com/vrc-vulpe/vrcpm-public/releases/download/0.3.1-beta/VRCPM_0.3.1-beta.zip)
 
-CURRENT BUILD : `0.3.0 beta`
+CURRENT BUILD : `0.3.1 beta`
 
 > **Beta software.** VRChat, Steam, and Easy Anti-Cheat behavior can vary between systems. Back up important profile data before making account changes.
 
@@ -105,6 +105,12 @@ No. It checks GitHub Releases at startup and displays a download button when it 
 - Removing a whole profile cannot remove a Windows account unless VRCPM verifies that the account belongs to that profile and was created by VRCPM as an isolation profile.
 
 ## Changelog
+
+### 0.3.1 beta
+
+- Added the **Support this project!** link to the app footer.
+- Fixed profile details refreshing immediately after edits.
+- Added a seasonal **Happy New Year!** greeting shown from January 1 through January 8.
 
 ### 0.3.0 beta
 
